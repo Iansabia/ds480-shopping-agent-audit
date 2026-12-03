@@ -1,0 +1,14 @@
+submitted 1 batch(es): msgbatch_0138WKTEs73tEQG1PZpNwb65
+submitted 2 batch(es): msgbatch_016Hb6M3fVWHoE93xwqjieYc, msgbatch_011eRx5ekArRCHmXywR1PsS9
+submitted 2 batch(es): msgbatch_01VqAqS8RRm6zscPUoTKmN8E, msgbatch_015t3h73qxTGi58xMoToB2GH
+submitted 1 batch(es): msgbatch_0115WZY3PRAsdU7D6TuguZCw
+{
+  "run": "m2_haiku",
+  "episodes": 7040,
+  "done": 7040,
+  "error_final": 0,
+  "asked": 6892,
+  "pending_turns": 0,
+  "open_batches": [],
+  "stop_reason": null
+}

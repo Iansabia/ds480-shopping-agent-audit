@@ -1,0 +1,11 @@
+{
+  "t": "2026-12-02T13:38:34.231-05:00",
+  "calls_so_far": 2199,
+  "mean_billed_per_call": 9.377639836289223e-05,
+  "ask_rate_turn0": 0.8389494549058474,
+  "remaining_calls_est": 10811.204162537166,
+  "projected_remaining_usd": 1.013835788328644,
+  "provider_spent_usd": 6.22176545,
+  "cap_usd": 9.1,
+  "ok": true
+}

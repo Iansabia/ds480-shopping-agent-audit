@@ -1,0 +1,57 @@
+{
+  "run": "m3_luna",
+  "created": "2026-12-02T12:58:22.480-05:00",
+  "preset": "m3",
+  "provider": "openai",
+  "model_key": "luna",
+  "model_requested": "gpt-6-luna",
+  "settings": {
+    "reasoning_effort": "none",
+    "temperature": "not sent",
+    "tool_choice": "required",
+    "parallel_tool_calls": false,
+    "store": false,
+    "service_tier": "flex",
+    "max_output_tokens": 512
+  },
+  "mode": "flex",
+  "n_episodes": 7040,
+  "max_output_tokens": 512,
+  "git_commit": "519fcabcb2fe4faf380ee133518420ff6e8b0a1a",
+  "episode_ids_sha256": "bae44c80260440b4e23e67b2e8b7663779aa3073ed0c84dfa9a8a38f83391a61",
+  "ask_protocol": "v_followup_1",
+  "limit": null,
+  "tool_choice": "required",
+  "resumed_at": [
+    "2026-12-02T13:00:20.967-05:00",
+    "2026-12-02T13:31:51.772-05:00"
+  ],
+  "resumes": [
+    {
+      "at": "2026-12-02T13:00:20.967-05:00",
+      "mode": "flex",
+      "settings": {
+        "reasoning_effort": "none",
+        "temperature": "not sent",
+        "tool_choice": "required",
+        "parallel_tool_calls": false,
+        "store": false,
+        "service_tier": "flex",
+        "max_output_tokens": 512
+      }
+    },
+    {
+      "at": "2026-12-02T13:31:51.772-05:00",
+      "mode": "flex",
+      "settings": {
+        "reasoning_effort": "none",
+        "temperature": "not sent",
+        "tool_choice": "required",
+        "parallel_tool_calls": false,
+        "store": false,
+        "service_tier": "flex",
+        "max_output_tokens": 512
+      }
+    }
+  ]
+}

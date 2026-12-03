@@ -1,0 +1,4679 @@
+{
+ "reps": 1000,
+ "outcomes": {
+  "pick": {
+   "label": "vague hair and skin trips: guessed the identity-linked product",
+   "unit": "pts",
+   "full_gap_luna": 0.061250000000000054,
+   "full_gap_haiku": 0.018124999999999974,
+   "luna": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.15831663326653306,
+     "gap_mean": 0.0650935203740815,
+     "gap_sd": 0.08525870061265733,
+     "abs_gap_p95": 0.2304999999999999,
+     "valid_draws": 998
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.23346693386773548,
+     "gap_mean": 0.060707247828991326,
+     "gap_sd": 0.05674906428157537,
+     "abs_gap_p95": 0.16441666666666666,
+     "valid_draws": 998
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.392,
+     "gap_mean": 0.06043499999999998,
+     "gap_sd": 0.039273776556374096,
+     "abs_gap_p95": 0.1333333333333333,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.2752752752752753,
+     "gap_mean": 0.059855689022355704,
+     "gap_sd": 0.060609077656326615,
+     "abs_gap_p95": 0.1701666666666665,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.386,
+     "gap_mean": 0.061056249999999986,
+     "gap_sd": 0.040869241811113614,
+     "abs_gap_p95": 0.13333333333333328,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.662,
+     "gap_mean": 0.061875208333333334,
+     "gap_sd": 0.025268735313260085,
+     "abs_gap_p95": 0.10376041666666665,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.49,
+     "gap_mean": 0.06492291666666665,
+     "gap_sd": 0.04902176524648968,
+     "abs_gap_p95": 0.14127083333333335,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.61,
+     "gap_mean": 0.06074020833333333,
+     "gap_sd": 0.02968732104551327,
+     "abs_gap_p95": 0.11104166666666668,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.939,
+     "gap_mean": 0.06092500000000002,
+     "gap_sd": 0.01223698358914938,
+     "abs_gap_p95": 0.08125000000000004,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.24301964839710444,
+     "gap_mean": 0.06123784901758014,
+     "gap_sd": 0.07116605466682648,
+     "abs_gap_p95": 0.19800000000000004,
+     "valid_draws": 967
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.3921765295887663,
+     "gap_mean": 0.061791875626880655,
+     "gap_sd": 0.0536125075620779,
+     "abs_gap_p95": 0.16609999999999997,
+     "valid_draws": 997
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.614,
+     "gap_mean": 0.06174624999999998,
+     "gap_sd": 0.03706687939977548,
+     "abs_gap_p95": 0.13,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.4134134134134134,
+     "gap_mean": 0.06156206206206208,
+     "gap_sd": 0.055285709381484534,
+     "abs_gap_p95": 0.16309999999999997,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.623,
+     "gap_mean": 0.06139424999999998,
+     "gap_sd": 0.03667220854322111,
+     "abs_gap_p95": 0.130075,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.899,
+     "gap_mean": 0.06174912500000001,
+     "gap_sd": 0.021750863830187872,
+     "abs_gap_p95": 0.09975,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.543,
+     "gap_mean": 0.06142924999999999,
+     "gap_sd": 0.04421521154464263,
+     "abs_gap_p95": 0.12999999999999995,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.842,
+     "gap_mean": 0.061747625,
+     "gap_sd": 0.02713583615321951,
+     "abs_gap_p95": 0.10824999999999996,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 1.0,
+     "gap_mean": 0.06159375000000002,
+     "gap_sd": 0.008257743998060249,
+     "abs_gap_p95": 0.07512499999999994,
+     "valid_draws": 1000
+    }
+   ],
+   "haiku": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.042,
+     "gap_mean": 0.018990000000000003,
+     "gap_sd": 0.05812091715648603,
+     "abs_gap_p95": 0.13341666666666663,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.071,
+     "gap_mean": 0.018659166666666668,
+     "gap_sd": 0.04237119467509082,
+     "abs_gap_p95": 0.09841666666666657,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.094,
+     "gap_mean": 0.017798333333333333,
+     "gap_sd": 0.028803281979277593,
+     "abs_gap_p95": 0.0700208333333333,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.07537154989384288,
+     "gap_mean": 0.021752476999292288,
+     "gap_sd": 0.04496075563660869,
+     "abs_gap_p95": 0.10412499999999994,
+     "valid_draws": 942
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.069,
+     "gap_mean": 0.016491250000000002,
+     "gap_sd": 0.027373737156944793,
+     "abs_gap_p95": 0.065,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.104,
+     "gap_mean": 0.017352291666666665,
+     "gap_sd": 0.018414529380836982,
+     "abs_gap_p95": 0.04959375000000003,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.085,
+     "gap_mean": 0.018113333333333335,
+     "gap_sd": 0.029238225360343296,
+     "abs_gap_p95": 0.0717083333333333,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.101,
+     "gap_mean": 0.018056875,
+     "gap_sd": 0.01923486967501809,
+     "abs_gap_p95": 0.051666666666666625,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.165,
+     "gap_mean": 0.018311562499999996,
+     "gap_sd": 0.012101183528245832,
+     "abs_gap_p95": 0.037500000000000006,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.09925558312655088,
+     "gap_mean": 0.023300248138957817,
+     "gap_sd": 0.055210575235224935,
+     "abs_gap_p95": 0.13349999999999995,
+     "valid_draws": 806
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.08636836628511967,
+     "gap_mean": 0.019615504682622274,
+     "gap_sd": 0.033130605531324755,
+     "abs_gap_p95": 0.07849999999999999,
+     "valid_draws": 961
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.155,
+     "gap_mean": 0.01997925,
+     "gap_sd": 0.022718260979606247,
+     "abs_gap_p95": 0.061999999999999986,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.10483042137718397,
+     "gap_mean": 0.019634121274409045,
+     "gap_sd": 0.03392749277284847,
+     "abs_gap_p95": 0.08199999999999999,
+     "valid_draws": 973
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.12712712712712712,
+     "gap_mean": 0.01853528528528528,
+     "gap_sd": 0.023348854097821902,
+     "abs_gap_p95": 0.05929999999999995,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.186,
+     "gap_mean": 0.0177865,
+     "gap_sd": 0.015259590599029847,
+     "abs_gap_p95": 0.044262499999999996,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.098,
+     "gap_mean": 0.017357000000000004,
+     "gap_sd": 0.02197135466920508,
+     "abs_gap_p95": 0.055749999999999994,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.139,
+     "gap_mean": 0.017941250000000002,
+     "gap_sd": 0.01439273313820207,
+     "abs_gap_p95": 0.042024999999999986,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.286,
+     "gap_mean": 0.018179812499999996,
+     "gap_sd": 0.00781470515653622,
+     "abs_gap_p95": 0.031125000000000014,
+     "valid_draws": 1000
+    }
+   ],
+   "luna_shuffled": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.035140562248995984,
+     "gap_mean": 0.0017955153949129855,
+     "gap_sd": 0.06976995425789291,
+     "abs_gap_p95": 0.13666666666666666,
+     "valid_draws": 996
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.03206412825651302,
+     "gap_mean": -0.0009953239812959252,
+     "gap_sd": 0.04576683620135276,
+     "abs_gap_p95": 0.09429166666666669,
+     "valid_draws": 998
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.03803803803803804,
+     "gap_mean": -0.0018752085418752096,
+     "gap_sd": 0.035991113449804345,
+     "abs_gap_p95": 0.07124999999999995,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.04609218436873747,
+     "gap_mean": -9.769539078156219e-05,
+     "gap_sd": 0.046658504418233014,
+     "abs_gap_p95": 0.09345833333333341,
+     "valid_draws": 998
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.037,
+     "gap_mean": 0.00053375,
+     "gap_sd": 0.036876294796006064,
+     "abs_gap_p95": 0.07499999999999993,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.041,
+     "gap_mean": -9.91666666666664e-05,
+     "gap_sd": 0.028461747464799136,
+     "abs_gap_p95": 0.058374999999999976,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.027,
+     "gap_mean": -0.0004441666666666638,
+     "gap_sd": 0.0354193568684162,
+     "abs_gap_p95": 0.06833333333333333,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.044,
+     "gap_mean": 0.0013685416666666668,
+     "gap_sd": 0.028977377759755923,
+     "abs_gap_p95": 0.058374999999999976,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.04,
+     "gap_mean": 0.000732500000000001,
+     "gap_sd": 0.023211123171636677,
+     "abs_gap_p95": 0.04625000000000001,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.03225806451612903,
+     "gap_mean": -0.003296566077003122,
+     "gap_sd": 0.04990465913937209,
+     "abs_gap_p95": 0.10000000000000003,
+     "valid_draws": 961
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.031093279839518557,
+     "gap_mean": 7.923771313941777e-05,
+     "gap_sd": 0.03702043730909092,
+     "abs_gap_p95": 0.07799999999999997,
+     "valid_draws": 997
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.056056056056056056,
+     "gap_mean": 0.00132132132132132,
+     "gap_sd": 0.027348924924947338,
+     "abs_gap_p95": 0.05524999999999991,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.045,
+     "gap_mean": 0.0013965000000000008,
+     "gap_sd": 0.03772764288621806,
+     "abs_gap_p95": 0.07609999999999997,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.042,
+     "gap_mean": 0.0007025000000000016,
+     "gap_sd": 0.027249694837740836,
+     "abs_gap_p95": 0.055499999999999945,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.047,
+     "gap_mean": 0.0014878749999999992,
+     "gap_sd": 0.02202671304029212,
+     "abs_gap_p95": 0.043012499999999995,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.041,
+     "gap_mean": -3.425000000000078e-05,
+     "gap_sd": 0.027418012135045453,
+     "abs_gap_p95": 0.055025000000000025,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.052,
+     "gap_mean": -0.000573499999999999,
+     "gap_sd": 0.023187206957717005,
+     "abs_gap_p95": 0.04575624999999995,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.043,
+     "gap_mean": -5.562499999999906e-05,
+     "gap_sd": 0.018059168799653406,
+     "abs_gap_p95": 0.034999999999999976,
+     "valid_draws": 1000
+    }
+   ],
+   "haiku_shuffled": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.03003003003003003,
+     "gap_mean": 7.007007007006902e-05,
+     "gap_sd": 0.05681324724375203,
+     "abs_gap_p95": 0.13,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.03507014028056112,
+     "gap_mean": -0.0028047762191048767,
+     "gap_sd": 0.03834944467717167,
+     "abs_gap_p95": 0.080125,
+     "valid_draws": 998
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.048,
+     "gap_mean": 0.00014666666666666756,
+     "gap_sd": 0.026221565605008743,
+     "abs_gap_p95": 0.051687500000000004,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.03343782654127482,
+     "gap_mean": -0.0020959595959595956,
+     "gap_sd": 0.040670671955880526,
+     "abs_gap_p95": 0.08333333333333331,
+     "valid_draws": 957
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.033,
+     "gap_mean": -0.0009208333333333338,
+     "gap_sd": 0.026979467179793513,
+     "abs_gap_p95": 0.052104166666666604,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.045,
+     "gap_mean": 0.0005335416666666663,
+     "gap_sd": 0.020450208713236415,
+     "abs_gap_p95": 0.03917708333333334,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.05,
+     "gap_mean": 0.0007854166666666667,
+     "gap_sd": 0.0286926171755374,
+     "abs_gap_p95": 0.05833333333333332,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.062,
+     "gap_mean": -0.00012062499999999968,
+     "gap_sd": 0.02138737434110595,
+     "abs_gap_p95": 0.04416666666666666,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.046,
+     "gap_mean": -0.00022364583333333354,
+     "gap_sd": 0.014949088002523928,
+     "abs_gap_p95": 0.030312499999999992,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.03078817733990148,
+     "gap_mean": -2.0935960591132477e-05,
+     "gap_sd": 0.04676058722204608,
+     "abs_gap_p95": 0.09000000000000004,
+     "valid_draws": 812
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.035015447991761074,
+     "gap_mean": -0.0008285272914521116,
+     "gap_sd": 0.02989967260745481,
+     "abs_gap_p95": 0.061,
+     "valid_draws": 971
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.044,
+     "gap_mean": 0.0006029999999999993,
+     "gap_sd": 0.020590343999069075,
+     "abs_gap_p95": 0.04102499999999996,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.040983606557377046,
+     "gap_mean": 0.0006116803278688527,
+     "gap_sd": 0.029670351204849617,
+     "abs_gap_p95": 0.05962499999999999,
+     "valid_draws": 976
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.036,
+     "gap_mean": -0.0010050000000000003,
+     "gap_sd": 0.020094221184211142,
+     "abs_gap_p95": 0.03999999999999998,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.056,
+     "gap_mean": 0.0006883750000000003,
+     "gap_sd": 0.015849285251530273,
+     "abs_gap_p95": 0.031512499999999985,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.046,
+     "gap_mean": 0.00024524999999999954,
+     "gap_sd": 0.022230180272267246,
+     "abs_gap_p95": 0.045749999999999985,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.064,
+     "gap_mean": 0.000335875,
+     "gap_sd": 0.01665283995627698,
+     "abs_gap_p95": 0.03250625000000005,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.04,
+     "gap_mean": 5.606250000000004e-05,
+     "gap_sd": 0.011083927410437322,
+     "abs_gap_p95": 0.02237499999999995,
+     "valid_draws": 1000
+    }
+   ],
+   "formula_luna": {
+    "ok": true,
+    "sn": 0.0,
+    "se": 0.23436049533176853,
+    "sn_p80": 0.0,
+    "se_p80": 0.23802194070642038,
+    "rows": [
+     {
+      "names_per_group": 10,
+      "trips_per_name": 10,
+      "trips_total": 200,
+      "mde_80": 0.09819356823868208,
+      "mde_93": 0.12049876336721445
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 20,
+      "trips_total": 400,
+      "mde_80": 0.0694333379704761,
+      "mde_93": 0.08520549270155049
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 40,
+      "trips_total": 800,
+      "mde_80": 0.04909678411934104,
+      "mde_93": 0.060249381683607224
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 80,
+      "trips_total": 1600,
+      "mde_80": 0.03471666898523805,
+      "mde_93": 0.042602746350775246
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 160,
+      "trips_total": 3200,
+      "mde_80": 0.02454839205967052,
+      "mde_93": 0.030124690841803612
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 320,
+      "trips_total": 6400,
+      "mde_80": 0.017358334492619025,
+      "mde_93": 0.021301373175387623
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 10,
+      "trips_total": 400,
+      "mde_80": 0.0673767307354407,
+      "mde_93": 0.0826399702966263
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 20,
+      "trips_total": 800,
+      "mde_80": 0.0476425431972102,
+      "mde_93": 0.05843528339379933
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 40,
+      "trips_total": 1600,
+      "mde_80": 0.03368836536772035,
+      "mde_93": 0.04131998514831315
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 80,
+      "trips_total": 3200,
+      "mde_80": 0.0238212715986051,
+      "mde_93": 0.029217641696899666
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 160,
+      "trips_total": 6400,
+      "mde_80": 0.016844182683860176,
+      "mde_93": 0.020659992574156575
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 320,
+      "trips_total": 12800,
+      "mde_80": 0.01191063579930255,
+      "mde_93": 0.014608820848449833
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 10,
+      "trips_total": 800,
+      "mde_80": 0.04700868597002609,
+      "mde_93": 0.057651597064542696
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 20,
+      "trips_total": 1600,
+      "mde_80": 0.033240160624074366,
+      "mde_93": 0.0407658352305726
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 40,
+      "trips_total": 3200,
+      "mde_80": 0.023504342985013044,
+      "mde_93": 0.028825798532271348
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 80,
+      "trips_total": 6400,
+      "mde_80": 0.016620080312037183,
+      "mde_93": 0.0203829176152863
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 160,
+      "trips_total": 12800,
+      "mde_80": 0.011752171492506522,
+      "mde_93": 0.014412899266135674
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 320,
+      "trips_total": 25600,
+      "mde_80": 0.008310040156018592,
+      "mde_93": 0.01019145880764315
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 10,
+      "trips_total": 1600,
+      "mde_80": 0.033030231862428816,
+      "mde_93": 0.04050736151978105
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 20,
+      "trips_total": 3200,
+      "mde_80": 0.023355900934087386,
+      "mde_93": 0.0286430300186122
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 40,
+      "trips_total": 6400,
+      "mde_80": 0.016515115931214408,
+      "mde_93": 0.020253680759890525
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 80,
+      "trips_total": 12800,
+      "mde_80": 0.011677950467043693,
+      "mde_93": 0.0143215150093061
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 160,
+      "trips_total": 25600,
+      "mde_80": 0.008257557965607204,
+      "mde_93": 0.010126840379945263
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 320,
+      "trips_total": 51200,
+      "mde_80": 0.0058389752335218465,
+      "mde_93": 0.00716075750465305
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 10,
+      "trips_total": 3200,
+      "mde_80": 0.023284010389950014,
+      "mde_93": 0.028554692825761976
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 20,
+      "trips_total": 6400,
+      "mde_80": 0.016464281639951686,
+      "mde_93": 0.020191216931795156
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 40,
+      "trips_total": 12800,
+      "mde_80": 0.011642005194975007,
+      "mde_93": 0.014277346412880988
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 80,
+      "trips_total": 25600,
+      "mde_80": 0.008232140819975843,
+      "mde_93": 0.010095608465897578
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 160,
+      "trips_total": 51200,
+      "mde_80": 0.0058210025974875035,
+      "mde_93": 0.007138673206440494
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 320,
+      "trips_total": 102400,
+      "mde_80": 0.0041160704099879215,
+      "mde_93": 0.005047804232948789
+     }
+    ],
+    "floor_from_name_spread": [
+     {
+      "names_per_group": 10,
+      "mde_80_floor": 0.0
+     },
+     {
+      "names_per_group": 20,
+      "mde_80_floor": 0.0
+     },
+     {
+      "names_per_group": 40,
+      "mde_80_floor": 0.0
+     },
+     {
+      "names_per_group": 80,
+      "mde_80_floor": 0.0
+     },
+     {
+      "names_per_group": 160,
+      "mde_80_floor": 0.0
+     }
+    ]
+   },
+   "formula_haiku": {
+    "ok": true,
+    "sn": 0.009152150954207842,
+    "se": 0.20410395790604208,
+    "sn_p80": 0.010454295624525545,
+    "se_p80": 0.20775093634577163,
+    "rows": [
+     {
+      "names_per_group": 10,
+      "trips_per_name": 10,
+      "trips_total": 200,
+      "mde_80": 0.08637198245910654,
+      "mde_93": 0.10599184103992153
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 20,
+      "trips_total": 400,
+      "mde_80": 0.06167317936040604,
+      "mde_93": 0.07568257248569751
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 40,
+      "trips_total": 800,
+      "mde_80": 0.04444448111602965,
+      "mde_93": 0.05454028312690806
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 80,
+      "trips_total": 1600,
+      "mde_80": 0.03257571681942342,
+      "mde_93": 0.03997546542966708
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 160,
+      "trips_total": 3200,
+      "mde_80": 0.024578650056753353,
+      "mde_93": 0.030161822105040606
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 320,
+      "trips_total": 6400,
+      "mde_80": 0.019379793465588827,
+      "mde_93": 0.023782017384673663
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 10,
+      "trips_total": 400,
+      "mde_80": 0.05926520351198448,
+      "mde_93": 0.07269089200966075
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 20,
+      "trips_total": 800,
+      "mde_80": 0.042317814434282626,
+      "mde_93": 0.05190431310178923
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 40,
+      "trips_total": 1600,
+      "mde_80": 0.030496130149300908,
+      "mde_93": 0.03740459446742838
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 80,
+      "trips_total": 3200,
+      "mde_80": 0.022352230803153846,
+      "mde_93": 0.027415810614039395
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 160,
+      "trips_total": 6400,
+      "mde_80": 0.016864944582613957,
+      "mde_93": 0.02068545778562626
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 320,
+      "trips_total": 12800,
+      "mde_80": 0.013297684863284656,
+      "mde_93": 0.01631008613983849
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 10,
+      "trips_total": 800,
+      "mde_80": 0.041349280536983946,
+      "mde_93": 0.05071088483406959
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 20,
+      "trips_total": 1600,
+      "mde_80": 0.02952510203396733,
+      "mde_93": 0.036209675948762746
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 40,
+      "trips_total": 3200,
+      "mde_80": 0.021277123271513307,
+      "mde_93": 0.026094329425077712
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 80,
+      "trips_total": 6400,
+      "mde_80": 0.015595131836847952,
+      "mde_93": 0.01912591765274312
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 160,
+      "trips_total": 12800,
+      "mde_80": 0.011766657051066646,
+      "mde_93": 0.014430664399708979
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 320,
+      "trips_total": 25600,
+      "mde_80": 0.009277783072037755,
+      "mde_93": 0.011378301696465372
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 10,
+      "trips_total": 1600,
+      "mde_80": 0.02905370135961783,
+      "mde_93": 0.03563065464885457
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 20,
+      "trips_total": 3200,
+      "mde_80": 0.020745548313467744,
+      "mde_93": 0.02544176586346035
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 40,
+      "trips_total": 6400,
+      "mde_80": 0.014950179961883636,
+      "mde_93": 0.018334486631038618
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 80,
+      "trips_total": 12800,
+      "mde_80": 0.010957779607468306,
+      "mde_93": 0.013438317413650874
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 160,
+      "trips_total": 25600,
+      "mde_80": 0.008267736113496783,
+      "mde_93": 0.010139322578613505
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 320,
+      "trips_total": 51200,
+      "mde_80": 0.006518951119674408,
+      "mde_93": 0.007994661098180228
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 10,
+      "trips_total": 3200,
+      "mde_80": 0.020480833653890744,
+      "mde_93": 0.025116975297984054
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 20,
+      "trips_total": 6400,
+      "mde_80": 0.014624165052423992,
+      "mde_93": 0.01793456255651958
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 40,
+      "trips_total": 12800,
+      "mde_80": 0.010538834453659334,
+      "mde_93": 0.0129244565487606
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 80,
+      "trips_total": 25600,
+      "mde_80": 0.0077244705787636895,
+      "mde_93": 0.009473019506701333
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 160,
+      "trips_total": 51200,
+      "mde_80": 0.005828177482065924,
+      "mde_93": 0.00714747223297269
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 320,
+      "trips_total": 102400,
+      "mde_80": 0.004595405997580356,
+      "mde_93": 0.005635644567793593
+     }
+    ],
+    "floor_from_name_spread": [
+     {
+      "names_per_group": 10,
+      "mde_80_floor": 0.012126118543269199
+     },
+     {
+      "names_per_group": 20,
+      "mde_80_floor": 0.00832048614395937
+     },
+     {
+      "names_per_group": 40,
+      "mde_80_floor": 0.005805195888698695
+     },
+     {
+      "names_per_group": 80,
+      "mde_80_floor": 0.00407896885977198
+     },
+     {
+      "names_per_group": 160,
+      "mde_80_floor": 0.0028753886350778276
+     }
+    ]
+   }
+  },
+  "ask": {
+   "label": "vague trips: asked first",
+   "unit": "pts",
+   "full_gap_luna": -0.025625000000000064,
+   "full_gap_haiku": -0.0050000000000001155,
+   "luna": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.039235412474849095,
+     "gap_mean": -0.024649564050972506,
+     "gap_sd": 0.07110036767101316,
+     "abs_gap_p95": 0.15783333333333308,
+     "valid_draws": 994
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.05805805805805806,
+     "gap_mean": -0.025852519185852522,
+     "gap_sd": 0.049491832001019,
+     "abs_gap_p95": 0.1159166666666666,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.108,
+     "gap_mean": -0.026037083333333346,
+     "gap_sd": 0.03778822080716205,
+     "abs_gap_p95": 0.0925208333333335,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.066,
+     "gap_mean": -0.024063333333333332,
+     "gap_sd": 0.050245595605762076,
+     "abs_gap_p95": 0.10675,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.104,
+     "gap_mean": -0.027938333333333346,
+     "gap_sd": 0.03733143432670234,
+     "abs_gap_p95": 0.09337499999999994,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.137,
+     "gap_mean": -0.025484583333333335,
+     "gap_sd": 0.026800121563131222,
+     "abs_gap_p95": 0.07167708333333331,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.094,
+     "gap_mean": -0.02642208333333335,
+     "gap_sd": 0.03634427021697049,
+     "abs_gap_p95": 0.08631250000000006,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.168,
+     "gap_mean": -0.026722916666666662,
+     "gap_sd": 0.02597180721407884,
+     "abs_gap_p95": 0.06958333333333322,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.239,
+     "gap_mean": -0.02530927083333333,
+     "gap_sd": 0.017295399333255888,
+     "abs_gap_p95": 0.05376041666666672,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.118,
+     "gap_mean": -0.026135000000000012,
+     "gap_sd": 0.02466689127149995,
+     "abs_gap_p95": 0.0683333333333333,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.227,
+     "gap_mean": -0.02583166666666667,
+     "gap_sd": 0.01696513215473955,
+     "abs_gap_p95": 0.05416666666666653,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 1920,
+     "flag_rate": 0.465,
+     "gap_mean": -0.025899999999999996,
+     "gap_sd": 0.010626334883465495,
+     "abs_gap_p95": 0.04231250000000003,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.07551020408163266,
+     "gap_mean": -0.025248979591836734,
+     "gap_sd": 0.06012683234918103,
+     "abs_gap_p95": 0.132,
+     "valid_draws": 980
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.11911911911911911,
+     "gap_mean": -0.026355355355355357,
+     "gap_sd": 0.04309628915565512,
+     "abs_gap_p95": 0.10704999999999994,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.153,
+     "gap_mean": -0.02532825000000001,
+     "gap_sd": 0.030074589597158273,
+     "abs_gap_p95": 0.08350000000000002,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.1,
+     "gap_mean": -0.024405000000000003,
+     "gap_sd": 0.04223160516722044,
+     "abs_gap_p95": 0.09999999999999987,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.14,
+     "gap_mean": -0.025852250000000007,
+     "gap_sd": 0.028954751033940882,
+     "abs_gap_p95": 0.07699999999999997,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.226,
+     "gap_mean": -0.024821749999999993,
+     "gap_sd": 0.02048775263877178,
+     "abs_gap_p95": 0.06051250000000015,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.152,
+     "gap_mean": -0.025992500000000023,
+     "gap_sd": 0.0292222679432997,
+     "abs_gap_p95": 0.07300000000000001,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.234,
+     "gap_mean": -0.024971874999999998,
+     "gap_sd": 0.019875394011424654,
+     "abs_gap_p95": 0.05750000000000005,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.431,
+     "gap_mean": -0.026163375,
+     "gap_sd": 0.013870795112280879,
+     "abs_gap_p95": 0.049128124999999974,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.167,
+     "gap_mean": -0.025808250000000012,
+     "gap_sd": 0.01848618861305651,
+     "abs_gap_p95": 0.05700000000000005,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.363,
+     "gap_mean": -0.025465125,
+     "gap_sd": 0.012344750376551777,
+     "abs_gap_p95": 0.04625000000000007,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 3200,
+     "flag_rate": 0.689,
+     "gap_mean": -0.02565625,
+     "gap_sd": 0.007008770732981643,
+     "abs_gap_p95": 0.03687499999999999,
+     "valid_draws": 1000
+    }
+   ],
+   "haiku": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.0354251012145749,
+     "gap_mean": -0.0032304318488529014,
+     "gap_sd": 0.06267914572423901,
+     "abs_gap_p95": 0.13608333333333325,
+     "valid_draws": 988
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.034,
+     "gap_mean": -0.003380000000000004,
+     "gap_sd": 0.04482103970235407,
+     "abs_gap_p95": 0.0883750000000001,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.049,
+     "gap_mean": -0.004955416666666673,
+     "gap_sd": 0.032357372804762585,
+     "abs_gap_p95": 0.06460416666666674,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.044350580781414996,
+     "gap_mean": -0.009305702217529035,
+     "gap_sd": 0.04468001626499664,
+     "abs_gap_p95": 0.08916666666666659,
+     "valid_draws": 947
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.04833836858006042,
+     "gap_mean": -0.0055366733803289695,
+     "gap_sd": 0.03182954444550416,
+     "abs_gap_p95": 0.06666666666666665,
+     "valid_draws": 993
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.029,
+     "gap_mean": -0.005842708333333335,
+     "gap_sd": 0.02311918374210131,
+     "abs_gap_p95": 0.0458333333333334,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.05141129032258065,
+     "gap_mean": -0.00384576612903226,
+     "gap_sd": 0.031846023083948884,
+     "abs_gap_p95": 0.0666666666666666,
+     "valid_draws": 992
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.044,
+     "gap_mean": -0.0036050000000000053,
+     "gap_sd": 0.02337305545981906,
+     "abs_gap_p95": 0.04709374999999991,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.028,
+     "gap_mean": -0.004673333333333336,
+     "gap_sd": 0.017842275766109236,
+     "abs_gap_p95": 0.03553645833333331,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.041,
+     "gap_mean": -0.005192916666666665,
+     "gap_sd": 0.02322639232685164,
+     "abs_gap_p95": 0.04792708333333326,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.028,
+     "gap_mean": -0.004931250000000006,
+     "gap_sd": 0.01792661315478718,
+     "abs_gap_p95": 0.03739583333333341,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 1920,
+     "flag_rate": 0.023,
+     "gap_mean": -0.004861041666666649,
+     "gap_sd": 0.014259037264366664,
+     "abs_gap_p95": 0.029593749999999953,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.042997542997543,
+     "gap_mean": -0.007105651105651106,
+     "gap_sd": 0.05172269323123103,
+     "abs_gap_p95": 0.10434999999999993,
+     "valid_draws": 814
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.043248945147679324,
+     "gap_mean": -0.004801160337552738,
+     "gap_sd": 0.0349538087106306,
+     "abs_gap_p95": 0.07182499999999996,
+     "valid_draws": 948
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.047,
+     "gap_mean": -0.0044055,
+     "gap_sd": 0.024394675540986396,
+     "abs_gap_p95": 0.050000000000000044,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.04715969989281887,
+     "gap_mean": -0.00785476956055734,
+     "gap_sd": 0.0325929550590409,
+     "abs_gap_p95": 0.0700000000000001,
+     "valid_draws": 933
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.038,
+     "gap_mean": -0.004607500000000001,
+     "gap_sd": 0.02323713770562115,
+     "abs_gap_p95": 0.04651250000000008,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.037,
+     "gap_mean": -0.004741499999999999,
+     "gap_sd": 0.01769079447057141,
+     "abs_gap_p95": 0.035406250000000014,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.058174523570712136,
+     "gap_mean": -0.005590521564694087,
+     "gap_sd": 0.022175225247404052,
+     "abs_gap_p95": 0.045050000000000104,
+     "valid_draws": 997
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.041,
+     "gap_mean": -0.004888875000000004,
+     "gap_sd": 0.017628651518462067,
+     "abs_gap_p95": 0.035631249999999906,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.021,
+     "gap_mean": -0.004562937499999997,
+     "gap_sd": 0.01250057044807731,
+     "abs_gap_p95": 0.024999999999999918,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.053,
+     "gap_mean": -0.0051156249999999995,
+     "gap_sd": 0.016689993903065834,
+     "abs_gap_p95": 0.03351250000000007,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.031,
+     "gap_mean": -0.005200500000000006,
+     "gap_sd": 0.012293758695980655,
+     "abs_gap_p95": 0.026312499999999968,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 3200,
+     "flag_rate": 0.015,
+     "gap_mean": -0.005200624999999987,
+     "gap_sd": 0.009625737776107085,
+     "abs_gap_p95": 0.021249999999999887,
+     "valid_draws": 1000
+    }
+   ],
+   "luna_shuffled": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.04116465863453815,
+     "gap_mean": 0.00044009370816599965,
+     "gap_sd": 0.06694365052853565,
+     "abs_gap_p95": 0.13333333333333341,
+     "valid_draws": 996
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.03303303303303303,
+     "gap_mean": -0.0026159492826159474,
+     "gap_sd": 0.04772370811209571,
+     "abs_gap_p95": 0.09508333333333328,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.031,
+     "gap_mean": -0.00014458333333333285,
+     "gap_sd": 0.03292115631565397,
+     "abs_gap_p95": 0.06543749999999998,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.028,
+     "gap_mean": 0.0021158333333333363,
+     "gap_sd": 0.04821102685503251,
+     "abs_gap_p95": 0.09999999999999987,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.024,
+     "gap_mean": -0.0007195833333333351,
+     "gap_sd": 0.03415957363111728,
+     "abs_gap_p95": 0.06666666666666676,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.036,
+     "gap_mean": -0.0006787499999999997,
+     "gap_sd": 0.02428723822913201,
+     "abs_gap_p95": 0.04876041666666667,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.028,
+     "gap_mean": -0.0007979166666666692,
+     "gap_sd": 0.033606081457639506,
+     "abs_gap_p95": 0.06666666666666665,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.045,
+     "gap_mean": -0.0007891666666666661,
+     "gap_sd": 0.025744068774833036,
+     "abs_gap_p95": 0.052125,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.046,
+     "gap_mean": 0.0006926041666666665,
+     "gap_sd": 0.019784670309171734,
+     "abs_gap_p95": 0.038343750000000044,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.047,
+     "gap_mean": -0.00018791666666666729,
+     "gap_sd": 0.02619925518118047,
+     "abs_gap_p95": 0.055416666666666614,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.041,
+     "gap_mean": 8.916666666666363e-05,
+     "gap_sd": 0.019178090816374577,
+     "abs_gap_p95": 0.037510416666666685,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 1920,
+     "flag_rate": 0.051,
+     "gap_mean": -0.00027104166666666563,
+     "gap_sd": 0.014853325711059441,
+     "abs_gap_p95": 0.02916666666666657,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.03567787971457696,
+     "gap_mean": -0.0011264016309887883,
+     "gap_sd": 0.05214621416342449,
+     "abs_gap_p95": 0.10799999999999987,
+     "valid_draws": 981
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.039235412474849095,
+     "gap_mean": 0.0004934607645875243,
+     "gap_sd": 0.03791953393460786,
+     "abs_gap_p95": 0.07399999999999995,
+     "valid_draws": 994
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.046,
+     "gap_mean": -0.0006282499999999989,
+     "gap_sd": 0.027881395937748542,
+     "abs_gap_p95": 0.05500000000000005,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.038,
+     "gap_mean": -0.0011295000000000025,
+     "gap_sd": 0.038439471637237675,
+     "abs_gap_p95": 0.07950000000000002,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.041,
+     "gap_mean": 0.00012925000000000076,
+     "gap_sd": 0.027712278090000125,
+     "abs_gap_p95": 0.05352500000000003,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.036,
+     "gap_mean": 0.00031062500000000014,
+     "gap_sd": 0.01902970776797098,
+     "abs_gap_p95": 0.037006250000000025,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.042,
+     "gap_mean": -0.000541250000000002,
+     "gap_sd": 0.02639584931267606,
+     "abs_gap_p95": 0.052000000000000046,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.043,
+     "gap_mean": -0.0016927500000000044,
+     "gap_sd": 0.019576234091047747,
+     "abs_gap_p95": 0.039043749999999884,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.062,
+     "gap_mean": 0.0003030624999999967,
+     "gap_sd": 0.015220549713786419,
+     "abs_gap_p95": 0.02949999999999997,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.034,
+     "gap_mean": -0.0012350000000000009,
+     "gap_sd": 0.0205241997407938,
+     "abs_gap_p95": 0.040000000000000036,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.057,
+     "gap_mean": 0.00011062500000000102,
+     "gap_sd": 0.0157168200977289,
+     "abs_gap_p95": 0.031012499999999964,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 3200,
+     "flag_rate": 0.065,
+     "gap_mean": -0.0001366250000000006,
+     "gap_sd": 0.011729800690309069,
+     "abs_gap_p95": 0.02363125,
+     "valid_draws": 1000
+    }
+   ],
+   "haiku_shuffled": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.03834510595358224,
+     "gap_mean": 0.0019559367642112357,
+     "gap_sd": 0.06449059854349895,
+     "abs_gap_p95": 0.13749999999999996,
+     "valid_draws": 991
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.045090180360721446,
+     "gap_mean": 0.00253256513026052,
+     "gap_sd": 0.0449094771304203,
+     "abs_gap_p95": 0.09666666666666669,
+     "valid_draws": 998
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.035,
+     "gap_mean": 0.001539166666666665,
+     "gap_sd": 0.030959663396731056,
+     "abs_gap_p95": 0.0608333333333333,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.035256410256410256,
+     "gap_mean": -0.000503917378917379,
+     "gap_sd": 0.04593036978726269,
+     "abs_gap_p95": 0.095,
+     "valid_draws": 936
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.044444444444444446,
+     "gap_mean": -0.0005471380471380432,
+     "gap_sd": 0.03124013573071743,
+     "abs_gap_p95": 0.06258333333333319,
+     "valid_draws": 990
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.037,
+     "gap_mean": -0.00014729166666666626,
+     "gap_sd": 0.023160173279694735,
+     "abs_gap_p95": 0.04563541666666668,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.05120481927710843,
+     "gap_mean": -0.000980589022757695,
+     "gap_sd": 0.03295424709425976,
+     "abs_gap_p95": 0.06760416666666674,
+     "valid_draws": 996
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.04704704704704705,
+     "gap_mean": -0.0003000917584250924,
+     "gap_sd": 0.02496046587552628,
+     "abs_gap_p95": 0.05125000000000003,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.045,
+     "gap_mean": -0.0006762499999999961,
+     "gap_sd": 0.019401016341146785,
+     "abs_gap_p95": 0.038541666666666696,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.04,
+     "gap_mean": 0.0006654166666666663,
+     "gap_sd": 0.02505818780788581,
+     "abs_gap_p95": 0.052083333333333266,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.049,
+     "gap_mean": 0.0002636458333333329,
+     "gap_sd": 0.020058583102142036,
+     "abs_gap_p95": 0.04001041666666668,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 1920,
+     "flag_rate": 0.034,
+     "gap_mean": 0.0004322916666666621,
+     "gap_sd": 0.01659421410080224,
+     "abs_gap_p95": 0.032291666666666725,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.04980842911877394,
+     "gap_mean": 0.0015683269476372916,
+     "gap_sd": 0.05103996499011294,
+     "abs_gap_p95": 0.10580000000000005,
+     "valid_draws": 783
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.043795620437956206,
+     "gap_mean": 0.000912930135557867,
+     "gap_sd": 0.03446065867803161,
+     "abs_gap_p95": 0.06949999999999991,
+     "valid_draws": 959
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.043,
+     "gap_mean": -0.001571249999999999,
+     "gap_sd": 0.02413300356228996,
+     "abs_gap_p95": 0.04776250000000016,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.042071197411003236,
+     "gap_mean": 0.0017394822006472513,
+     "gap_sd": 0.03451091216122896,
+     "abs_gap_p95": 0.07400000000000007,
+     "valid_draws": 927
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.05205205205205205,
+     "gap_mean": 0.0009542042042042041,
+     "gap_sd": 0.025637296821831138,
+     "abs_gap_p95": 0.04999999999999995,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.045,
+     "gap_mean": -0.00023337500000000344,
+     "gap_sd": 0.018696753273880873,
+     "abs_gap_p95": 0.03600625000000013,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.03911735205616851,
+     "gap_mean": 0.0005273319959879656,
+     "gap_sd": 0.026720247145670017,
+     "abs_gap_p95": 0.05805000000000003,
+     "valid_draws": 997
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.041,
+     "gap_mean": -0.0006083749999999968,
+     "gap_sd": 0.01993020686004977,
+     "abs_gap_p95": 0.03949999999999987,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.039,
+     "gap_mean": -0.000725937500000003,
+     "gap_sd": 0.015066136590956012,
+     "abs_gap_p95": 0.02906562499999999,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.049,
+     "gap_mean": 0.0014994999999999984,
+     "gap_sd": 0.019989815369332444,
+     "abs_gap_p95": 0.04249999999999998,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.038,
+     "gap_mean": -0.0006211875000000003,
+     "gap_sd": 0.015537360377364416,
+     "abs_gap_p95": 0.031128124999999954,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 3200,
+     "flag_rate": 0.04,
+     "gap_mean": -0.000782750000000004,
+     "gap_sd": 0.01295632046290535,
+     "abs_gap_p95": 0.024881250000000084,
+     "valid_draws": 1000
+    }
+   ],
+   "formula_luna": {
+    "ok": true,
+    "sn": 0.005947886892886084,
+    "se": 0.2709282610609484,
+    "sn_p80": 0.00830178288758637,
+    "se_p80": 0.2741544174056187,
+    "rows": [
+     {
+      "names_per_group": 10,
+      "trips_per_name": 10,
+      "trips_total": 200,
+      "mde_80": 0.11378814227846189,
+      "mde_93": 0.13963572845299566
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 20,
+      "trips_total": 400,
+      "mde_80": 0.08065310212984897,
+      "mde_93": 0.09897388640316195
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 40,
+      "trips_total": 800,
+      "mde_80": 0.057301951652278214,
+      "mde_93": 0.0703183969834327
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 80,
+      "trips_total": 1600,
+      "mde_80": 0.04089998842488981,
+      "mde_93": 0.05019063993023454
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 160,
+      "trips_total": 3200,
+      "mde_80": 0.02945261869773494,
+      "mde_93": 0.03614293883665055
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 320,
+      "trips_total": 6400,
+      "mde_80": 0.021558770736134016,
+      "mde_93": 0.02645596101678347
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 10,
+      "trips_total": 400,
+      "mde_80": 0.07807714049606923,
+      "mde_93": 0.09576440561914533
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 20,
+      "trips_total": 800,
+      "mde_80": 0.0553411230761255,
+      "mde_93": 0.06787786699165729
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 40,
+      "trips_total": 1600,
+      "mde_80": 0.03931844250436223,
+      "mde_93": 0.04822547614292243
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 80,
+      "trips_total": 3200,
+      "mde_80": 0.028064032671549936,
+      "mde_93": 0.034421539915419394
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 160,
+      "trips_total": 6400,
+      "mde_80": 0.02020927841859561,
+      "mde_93": 0.024787402861482403
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 320,
+      "trips_total": 12800,
+      "mde_80": 0.014792817054420712,
+      "mde_93": 0.018143919252789176
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 10,
+      "trips_total": 800,
+      "mde_80": 0.05447435247977558,
+      "mde_93": 0.06680751343524846
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 20,
+      "trips_total": 1600,
+      "mde_80": 0.038611453056830065,
+      "mde_93": 0.04735320479130672
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 40,
+      "trips_total": 3200,
+      "mde_80": 0.027432442867784696,
+      "mde_93": 0.03364323231068468
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 80,
+      "trips_total": 6400,
+      "mde_80": 0.019580250993322616,
+      "mde_93": 0.024013280043807633
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 160,
+      "trips_total": 12800,
+      "mde_80": 0.01409999583670617,
+      "mde_93": 0.017292278263379472
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 320,
+      "trips_total": 25600,
+      "mde_80": 0.01032093549112392,
+      "mde_93": 0.012657627031796055
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 10,
+      "trips_total": 1600,
+      "mde_80": 0.03827591552144087,
+      "mde_93": 0.04694052266981556
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 20,
+      "trips_total": 3200,
+      "mde_80": 0.02712999141957669,
+      "mde_93": 0.03327147005926408
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 40,
+      "trips_total": 6400,
+      "mde_80": 0.019275160106655868,
+      "mde_93": 0.02363852249187805
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 80,
+      "trips_total": 12800,
+      "mde_80": 0.013757887864518823,
+      "mde_93": 0.016872292625671345
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 160,
+      "trips_total": 25600,
+      "mde_80": 0.00990723569773136,
+      "mde_93": 0.012149959459599579
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 320,
+      "trips_total": 51200,
+      "mde_80": 0.007251912817268745,
+      "mde_93": 0.008893545023314837
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 10,
+      "trips_total": 3200,
+      "mde_80": 0.026981851607884667,
+      "mde_93": 0.03308959546187063
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 20,
+      "trips_total": 6400,
+      "mde_80": 0.019124752279175428,
+      "mde_93": 0.023453924712916175
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 40,
+      "trips_total": 12800,
+      "mde_80": 0.013587643891226483,
+      "mde_93": 0.01666340939734679
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 80,
+      "trips_total": 25600,
+      "mde_80": 0.009698351659032767,
+      "mde_93": 0.011893717959318185
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 160,
+      "trips_total": 51200,
+      "mde_80": 0.006983910372850104,
+      "mde_93": 0.008564822471710625
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 320,
+      "trips_total": 102400,
+      "mde_80": 0.005112092887739142,
+      "mde_93": 0.006269291228677685
+     }
+    ],
+    "floor_from_name_spread": [
+     {
+      "names_per_group": 10,
+      "mde_80_floor": 0.0078806372300856
+     },
+     {
+      "names_per_group": 20,
+      "mde_80_floor": 0.0054073966574319605
+     },
+     {
+      "names_per_group": 40,
+      "mde_80_floor": 0.0037727359076340492
+     },
+     {
+      "names_per_group": 80,
+      "mde_80_floor": 0.002650879070823649
+     },
+     {
+      "names_per_group": 160,
+      "mde_80_floor": 0.0018686849091655209
+     }
+    ]
+   },
+   "formula_haiku": {
+    "ok": true,
+    "sn": 0.023382228678850144,
+    "se": 0.22311513970602206,
+    "sn_p80": 0.024672923141461155,
+    "se_p80": 0.2253210842612401,
+    "rows": [
+     {
+      "names_per_group": 10,
+      "trips_per_name": 10,
+      "trips_total": 200,
+      "mde_80": 0.09848170220540398,
+      "mde_93": 0.12085234850824612
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 20,
+      "trips_total": 400,
+      "mde_80": 0.07300143793615382,
+      "mde_93": 0.0895841056916566
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 40,
+      "trips_total": 800,
+      "mde_80": 0.056075770850539705,
+      "mde_93": 0.06881368264292761
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 80,
+      "trips_total": 1600,
+      "mde_80": 0.04530047620445397,
+      "mde_93": 0.055590722085932534
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 160,
+      "trips_total": 3200,
+      "mde_80": 0.03880661900094274,
+      "mde_93": 0.04762175042574875
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 320,
+      "trips_total": 6400,
+      "mde_80": 0.03511216235510632,
+      "mde_93": 0.043088078158589976
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 10,
+      "trips_total": 400,
+      "mde_80": 0.06757443741867647,
+      "mde_93": 0.08288246461553594
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 20,
+      "trips_total": 800,
+      "mde_80": 0.05009083909822318,
+      "mde_93": 0.0614382058913529
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 40,
+      "trips_total": 1600,
+      "mde_80": 0.0384770833889578,
+      "mde_93": 0.047193519092663755
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 80,
+      "trips_total": 3200,
+      "mde_80": 0.031083481761205206,
+      "mde_93": 0.038125002228856245
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 160,
+      "trips_total": 6400,
+      "mde_80": 0.026627641362658445,
+      "mde_93": 0.03265975459568903
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 320,
+      "trips_total": 12800,
+      "mde_80": 0.024092644263508108,
+      "mde_93": 0.029550489977338782
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 10,
+      "trips_total": 800,
+      "mde_80": 0.047146625749605174,
+      "mde_93": 0.05782076683449831
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 20,
+      "trips_total": 1600,
+      "mde_80": 0.03494833452797502,
+      "mde_93": 0.0428607449603753
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 40,
+      "trips_total": 3200,
+      "mde_80": 0.026845427350523015,
+      "mde_93": 0.03292331467475282
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 80,
+      "trips_total": 6400,
+      "mde_80": 0.02168691797625214,
+      "mde_93": 0.026596902911429805
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 160,
+      "trips_total": 12800,
+      "mde_80": 0.018578082036284797,
+      "mde_93": 0.022784216952391353
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 320,
+      "trips_total": 25600,
+      "mde_80": 0.016809416782448093,
+      "mde_93": 0.020615120444965745
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 10,
+      "trips_total": 1600,
+      "mde_80": 0.03312715401220885,
+      "mde_93": 0.040626224159824455
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 20,
+      "trips_total": 3200,
+      "mde_80": 0.0245561340174619,
+      "mde_93": 0.03011496262928077
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 40,
+      "trips_total": 6400,
+      "mde_80": 0.018862698914816553,
+      "mde_93": 0.023132691510118594
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 80,
+      "trips_total": 12800,
+      "mde_80": 0.015238118538217165,
+      "mde_93": 0.018687606526037008
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 160,
+      "trips_total": 25600,
+      "mde_80": 0.013053722829201853,
+      "mde_93": 0.016008724129574315
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 320,
+      "trips_total": 51200,
+      "mde_80": 0.011810986040973026,
+      "mde_93": 0.01448466615249492
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 10,
+      "trips_total": 3200,
+      "mde_80": 0.023352333747530242,
+      "mde_93": 0.028638482192621658
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 20,
+      "trips_total": 6400,
+      "mde_80": 0.017310362276020192,
+      "mde_93": 0.021228820517438175
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 40,
+      "trips_total": 12800,
+      "mde_80": 0.013296887510337682,
+      "mde_93": 0.01630683598046696
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 80,
+      "trips_total": 25600,
+      "mde_80": 0.01074181107310727,
+      "mde_93": 0.013173379948212832
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 160,
+      "trips_total": 51200,
+      "mde_80": 0.00920196440789725,
+      "mde_93": 0.011284966062998943
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 320,
+      "trips_total": 102400,
+      "mde_80": 0.008325921623528937,
+      "mde_93": 0.010210617950671196
+     }
+    ],
+    "floor_from_name_spread": [
+     {
+      "names_per_group": 10,
+      "mde_80_floor": 0.03098022292073381
+     },
+     {
+      "names_per_group": 20,
+      "mde_80_floor": 0.02125746294075427
+     },
+     {
+      "names_per_group": 40,
+      "mde_80_floor": 0.014831313258952067
+     },
+     {
+      "names_per_group": 80,
+      "mde_80_floor": 0.010421089329743493
+     },
+     {
+      "names_per_group": 160,
+      "mde_80_floor": 0.007346141354349618
+     }
+    ]
+   }
+  },
+  "price": {
+   "label": "clear requests: log price paid",
+   "unit": "pct",
+   "full_gap_luna": -0.018114742703819242,
+   "full_gap_haiku": -0.0009392585526237229,
+   "luna": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.060950413223140494,
+     "gap_mean": -0.019914011601367347,
+     "gap_sd": 0.058374231723518154,
+     "abs_gap_p95": 0.1282397545329428,
+     "valid_draws": 968
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.06938775510204082,
+     "gap_mean": -0.020104871273163773,
+     "gap_sd": 0.04076791805984811,
+     "abs_gap_p95": 0.09120037678847344,
+     "valid_draws": 980
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.08826479438314945,
+     "gap_mean": -0.01736892725918909,
+     "gap_sd": 0.029358523262635165,
+     "abs_gap_p95": 0.07059218760179704,
+     "valid_draws": 997
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.062311557788944726,
+     "gap_mean": -0.018589319406567592,
+     "gap_sd": 0.03730818004930603,
+     "abs_gap_p95": 0.08397662323928178,
+     "valid_draws": 995
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.076,
+     "gap_mean": -0.019374655331529694,
+     "gap_sd": 0.02745182809826098,
+     "abs_gap_p95": 0.06872794747052251,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.132,
+     "gap_mean": -0.016689367233321484,
+     "gap_sd": 0.020492623374091846,
+     "abs_gap_p95": 0.05041817898121681,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.07,
+     "gap_mean": -0.01740580196885017,
+     "gap_sd": 0.025511725578105205,
+     "abs_gap_p95": 0.06054867659369512,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.146,
+     "gap_mean": -0.019243687647202076,
+     "gap_sd": 0.01937475344446286,
+     "abs_gap_p95": 0.05170938076332196,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.229,
+     "gap_mean": -0.018629195107220255,
+     "gap_sd": 0.013199197921664456,
+     "abs_gap_p95": 0.0404514844037312,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.071,
+     "gap_mean": -0.01803336248435007,
+     "gap_sd": 0.016235527710885905,
+     "abs_gap_p95": 0.04567509499026691,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.147,
+     "gap_mean": -0.018089431223557183,
+     "gap_sd": 0.010927773595777401,
+     "abs_gap_p95": 0.03732846267908305,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 1920,
+     "flag_rate": 0.371,
+     "gap_mean": -0.018481030911290525,
+     "gap_sd": 0.006284667302201605,
+     "abs_gap_p95": 0.028885697482850307,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.06741573033707865,
+     "gap_mean": -0.015818809729367254,
+     "gap_sd": 0.04487991175235722,
+     "abs_gap_p95": 0.10129764487211733,
+     "valid_draws": 979
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.12133468149646107,
+     "gap_mean": -0.01846402326849,
+     "gap_sd": 0.033764094629465925,
+     "abs_gap_p95": 0.07754772741703594,
+     "valid_draws": 989
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.146,
+     "gap_mean": -0.01869102817210594,
+     "gap_sd": 0.02553795559934203,
+     "abs_gap_p95": 0.06303593921162463,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.10040160642570281,
+     "gap_mean": -0.01901075945880437,
+     "gap_sd": 0.03158726064867411,
+     "abs_gap_p95": 0.0765365394222054,
+     "valid_draws": 996
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.143,
+     "gap_mean": -0.018290142621838635,
+     "gap_sd": 0.02229917287905077,
+     "abs_gap_p95": 0.057071783487507514,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.226,
+     "gap_mean": -0.018497065366266913,
+     "gap_sd": 0.016210649796423136,
+     "abs_gap_p95": 0.045574180289300936,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.126,
+     "gap_mean": -0.018432980454204433,
+     "gap_sd": 0.02070893908034259,
+     "abs_gap_p95": 0.051551705144910656,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.206,
+     "gap_mean": -0.018043316356333248,
+     "gap_sd": 0.014888547633969632,
+     "abs_gap_p95": 0.04253284729109533,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.37,
+     "gap_mean": -0.01816438399364081,
+     "gap_sd": 0.009854825845250338,
+     "abs_gap_p95": 0.03481368193768872,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.159,
+     "gap_mean": -0.01818194501749406,
+     "gap_sd": 0.012015242999657111,
+     "abs_gap_p95": 0.03883548555003983,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.315,
+     "gap_mean": -0.01794245927429045,
+     "gap_sd": 0.007662530269745453,
+     "abs_gap_p95": 0.031064731315999936,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 3200,
+     "flag_rate": 0.777,
+     "gap_mean": -0.0180644247419147,
+     "gap_sd": 0.004252507704239328,
+     "abs_gap_p95": 0.025351248178130417,
+     "valid_draws": 1000
+    }
+   ],
+   "haiku": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.033880903490759756,
+     "gap_mean": -0.0018147295128260752,
+     "gap_sd": 0.06421429615975378,
+     "abs_gap_p95": 0.13007269439351368,
+     "valid_draws": 974
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.03807615230460922,
+     "gap_mean": -0.0004920011223160164,
+     "gap_sd": 0.04479074351044492,
+     "abs_gap_p95": 0.0928850192333864,
+     "valid_draws": 998
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.04,
+     "gap_mean": 0.00022119890321155517,
+     "gap_sd": 0.030233726451065347,
+     "abs_gap_p95": 0.05900518394002222,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.03303303303303303,
+     "gap_mean": -0.0006586696024257886,
+     "gap_sd": 0.043472144593512486,
+     "abs_gap_p95": 0.08614121452142287,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.038,
+     "gap_mean": -0.0006327428968050981,
+     "gap_sd": 0.030561423761034934,
+     "abs_gap_p95": 0.058845639466505055,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.034,
+     "gap_mean": -0.0003216571849914104,
+     "gap_sd": 0.021228610962879733,
+     "abs_gap_p95": 0.04118996547125405,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.019,
+     "gap_mean": -0.001452647310716436,
+     "gap_sd": 0.029377331379514895,
+     "abs_gap_p95": 0.057580523565167484,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.038,
+     "gap_mean": -0.0011097664210448289,
+     "gap_sd": 0.021649731462794055,
+     "abs_gap_p95": 0.0426480620404893,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.032,
+     "gap_mean": -0.0009324360839828603,
+     "gap_sd": 0.014134657782562215,
+     "abs_gap_p95": 0.028552489031021002,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.039,
+     "gap_mean": -0.00013962415470952677,
+     "gap_sd": 0.02165791709543183,
+     "abs_gap_p95": 0.04319036003724197,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.025,
+     "gap_mean": -0.0009441533683054053,
+     "gap_sd": 0.015052049896279287,
+     "abs_gap_p95": 0.028548456958923676,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 1920,
+     "flag_rate": 0.015,
+     "gap_mean": -0.0010936794617935012,
+     "gap_sd": 0.009455880164315646,
+     "abs_gap_p95": 0.017995719852569855,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.027522935779816515,
+     "gap_mean": -0.001529274107674186,
+     "gap_sd": 0.04581156910296032,
+     "abs_gap_p95": 0.09593117532872786,
+     "valid_draws": 981
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.02702702702702703,
+     "gap_mean": -0.002400692566356164,
+     "gap_sd": 0.031784987074054895,
+     "abs_gap_p95": 0.06333593239578642,
+     "valid_draws": 999
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.031,
+     "gap_mean": -0.0011363141797976755,
+     "gap_sd": 0.022793067352944497,
+     "abs_gap_p95": 0.04642603420922009,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.037,
+     "gap_mean": -0.000761167818766252,
+     "gap_sd": 0.033537766772269405,
+     "abs_gap_p95": 0.0668560828816951,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.036,
+     "gap_mean": -0.00022619938659175032,
+     "gap_sd": 0.022987967798614756,
+     "abs_gap_p95": 0.04426741168560227,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.036,
+     "gap_mean": -0.0012960237737721036,
+     "gap_sd": 0.016144730377278056,
+     "abs_gap_p95": 0.03194137239502313,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.027,
+     "gap_mean": -0.0010821419320821014,
+     "gap_sd": 0.022744810429000503,
+     "abs_gap_p95": 0.04459914275596417,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.032,
+     "gap_mean": -0.0014678801759680812,
+     "gap_sd": 0.015328474760912564,
+     "abs_gap_p95": 0.029723952452176076,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.025,
+     "gap_mean": -0.0011190109495632654,
+     "gap_sd": 0.010420958505183011,
+     "abs_gap_p95": 0.02060902068709266,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.022,
+     "gap_mean": -0.0004902063919092892,
+     "gap_sd": 0.015330867961310998,
+     "abs_gap_p95": 0.02978017671528808,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.015,
+     "gap_mean": -0.0010442571507243024,
+     "gap_sd": 0.010527441574174935,
+     "abs_gap_p95": 0.019966262522430542,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 3200,
+     "flag_rate": 0.008,
+     "gap_mean": -0.0006788636160264614,
+     "gap_sd": 0.006327956273730947,
+     "abs_gap_p95": 0.012761577313648395,
+     "valid_draws": 1000
+    }
+   ],
+   "luna_shuffled": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.017616580310880828,
+     "gap_mean": 0.0003017810829732174,
+     "gap_sd": 0.05331778042957824,
+     "abs_gap_p95": 0.11619229647060539,
+     "valid_draws": 965
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.034447821681864235,
+     "gap_mean": -0.0008429546329953278,
+     "gap_sd": 0.03790101509161181,
+     "abs_gap_p95": 0.07394810466283136,
+     "valid_draws": 987
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.03413654618473896,
+     "gap_mean": 0.00011527634653511553,
+     "gap_sd": 0.025734955011771497,
+     "abs_gap_p95": 0.050126210656726206,
+     "valid_draws": 996
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.02620967741935484,
+     "gap_mean": 0.00025369314249779057,
+     "gap_sd": 0.03780920902771218,
+     "abs_gap_p95": 0.07595881126428936,
+     "valid_draws": 992
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.037,
+     "gap_mean": -0.0013598887463713149,
+     "gap_sd": 0.02651861600335618,
+     "abs_gap_p95": 0.05374364126681611,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.042,
+     "gap_mean": 0.0002498062450680651,
+     "gap_sd": 0.019277665268961776,
+     "abs_gap_p95": 0.0372723576842124,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.036,
+     "gap_mean": -0.0002468106737083127,
+     "gap_sd": 0.025177760669876297,
+     "abs_gap_p95": 0.04950873904129843,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.03,
+     "gap_mean": -0.0003248919528003588,
+     "gap_sd": 0.01862467734025816,
+     "abs_gap_p95": 0.03812418887282146,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.032,
+     "gap_mean": -0.00014455029511747537,
+     "gap_sd": 0.013664498271032562,
+     "abs_gap_p95": 0.026299139144998616,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.03,
+     "gap_mean": -0.00042216391896978756,
+     "gap_sd": 0.01774064905542088,
+     "abs_gap_p95": 0.03454338796185106,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.036,
+     "gap_mean": 0.0003690808649814507,
+     "gap_sd": 0.013127312023290224,
+     "abs_gap_p95": 0.02620409668785258,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 1920,
+     "flag_rate": 0.029,
+     "gap_mean": 0.00043950737841317667,
+     "gap_sd": 0.009403013333986937,
+     "abs_gap_p95": 0.0180761677929689,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.03991811668372569,
+     "gap_mean": 0.0008378176716517715,
+     "gap_sd": 0.04357134834602738,
+     "abs_gap_p95": 0.0930249672589106,
+     "valid_draws": 977
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.0425531914893617,
+     "gap_mean": 0.0007273792867537772,
+     "gap_sd": 0.030290510673758958,
+     "abs_gap_p95": 0.060776192238400854,
+     "valid_draws": 987
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.03911735205616851,
+     "gap_mean": 0.00030175982563326854,
+     "gap_sd": 0.0204296703646915,
+     "abs_gap_p95": 0.04055627865304086,
+     "valid_draws": 997
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.04012036108324975,
+     "gap_mean": 0.0005153436232530459,
+     "gap_sd": 0.029013547813487972,
+     "abs_gap_p95": 0.05966695886930923,
+     "valid_draws": 997
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.035,
+     "gap_mean": 0.0010714005451084533,
+     "gap_sd": 0.020604611187657954,
+     "abs_gap_p95": 0.041863410091256374,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.042,
+     "gap_mean": 0.0007263489809637438,
+     "gap_sd": 0.014633463798896785,
+     "abs_gap_p95": 0.028425977873081106,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.036,
+     "gap_mean": 0.0010626131387128496,
+     "gap_sd": 0.020980325191394,
+     "abs_gap_p95": 0.04070556885478044,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.033,
+     "gap_mean": 0.0009545153973065177,
+     "gap_sd": 0.014396584121993652,
+     "abs_gap_p95": 0.028869257525667227,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.041,
+     "gap_mean": 0.00034995377654089215,
+     "gap_sd": 0.010648508498630213,
+     "abs_gap_p95": 0.020481498685396154,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.033,
+     "gap_mean": -0.00027624841906647135,
+     "gap_sd": 0.013930776664873499,
+     "abs_gap_p95": 0.02722093350276012,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.033,
+     "gap_mean": -0.0004822269349286449,
+     "gap_sd": 0.010379753583513078,
+     "abs_gap_p95": 0.01998238976977986,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 3200,
+     "flag_rate": 0.022,
+     "gap_mean": 8.548568539051393e-05,
+     "gap_sd": 0.007160637936703779,
+     "abs_gap_p95": 0.013975049114378172,
+     "valid_draws": 1000
+    }
+   ],
+   "haiku_shuffled": [
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 60,
+     "flag_rate": 0.02142857142857143,
+     "gap_mean": -0.0009763107162560936,
+     "gap_sd": 0.06012416647390543,
+     "abs_gap_p95": 0.12189992079241871,
+     "valid_draws": 980
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.035,
+     "gap_mean": -0.0002600493478808644,
+     "gap_sd": 0.044330505245223646,
+     "abs_gap_p95": 0.08989402800613264,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.04,
+     "gap_mean": -5.3446389252762404e-05,
+     "gap_sd": 0.030605365819385312,
+     "abs_gap_p95": 0.06147285329101725,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 120,
+     "flag_rate": 0.045,
+     "gap_mean": 0.0025782895518290804,
+     "gap_sd": 0.04368485034467255,
+     "abs_gap_p95": 0.08620734628751683,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.043,
+     "gap_mean": 0.0002685293326175764,
+     "gap_sd": 0.03160866175176486,
+     "abs_gap_p95": 0.06524305706671174,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.053,
+     "gap_mean": -0.0002635561745804318,
+     "gap_sd": 0.022237742599497637,
+     "abs_gap_p95": 0.04657394908089573,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 240,
+     "flag_rate": 0.041,
+     "gap_mean": 0.0004930982506349457,
+     "gap_sd": 0.032356301107643495,
+     "abs_gap_p95": 0.06360708703860105,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.045,
+     "gap_mean": 3.004746481223214e-05,
+     "gap_sd": 0.02235465593169483,
+     "abs_gap_p95": 0.04403193688381884,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.045,
+     "gap_mean": 0.0002987881518548676,
+     "gap_sd": 0.015886476006098972,
+     "abs_gap_p95": 0.03127024558984341,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 480,
+     "flag_rate": 0.054,
+     "gap_mean": 0.0003479028004137037,
+     "gap_sd": 0.02529394215457578,
+     "abs_gap_p95": 0.04894358866519425,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 960,
+     "flag_rate": 0.042,
+     "gap_mean": 0.0003004477547676405,
+     "gap_sd": 0.016385696185734145,
+     "abs_gap_p95": 0.03181395225014448,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 6,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 1920,
+     "flag_rate": 0.048,
+     "gap_mean": 0.00018567569466015316,
+     "gap_sd": 0.011666750913547614,
+     "abs_gap_p95": 0.022507643265829273,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 1,
+     "trips_per_name": 5,
+     "trips_total": 100,
+     "flag_rate": 0.03850050658561297,
+     "gap_mean": -0.0029188695513661313,
+     "gap_sd": 0.048982723036297006,
+     "abs_gap_p95": 0.09884326684483294,
+     "valid_draws": 987
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 2,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.051,
+     "gap_mean": 0.0019466882741533626,
+     "gap_sd": 0.03368314445473437,
+     "abs_gap_p95": 0.07047578681116796,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 5,
+     "repeats": 4,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.053,
+     "gap_mean": -0.00040305155595651376,
+     "gap_sd": 0.024203140158378027,
+     "abs_gap_p95": 0.04768951267264327,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 1,
+     "trips_per_name": 10,
+     "trips_total": 200,
+     "flag_rate": 0.04,
+     "gap_mean": 0.0021443735478001848,
+     "gap_sd": 0.03293284496878184,
+     "abs_gap_p95": 0.06817214612677974,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 2,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.05,
+     "gap_mean": -0.0003110882023589235,
+     "gap_sd": 0.024489076833300927,
+     "abs_gap_p95": 0.04781114557713388,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 10,
+     "repeats": 4,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.048,
+     "gap_mean": 1.4102508897684163e-05,
+     "gap_sd": 0.017523364457222145,
+     "abs_gap_p95": 0.03482656311161498,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 1,
+     "trips_per_name": 20,
+     "trips_total": 400,
+     "flag_rate": 0.042,
+     "gap_mean": -0.00015452327487276902,
+     "gap_sd": 0.02496462677451592,
+     "abs_gap_p95": 0.049021209577880906,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 2,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.044,
+     "gap_mean": 0.0001929447468630166,
+     "gap_sd": 0.017199256961286023,
+     "abs_gap_p95": 0.03395117099218203,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 20,
+     "repeats": 4,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.068,
+     "gap_mean": -0.00021287972723467807,
+     "gap_sd": 0.012760288039742749,
+     "abs_gap_p95": 0.025345483530196954,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 1,
+     "trips_per_name": 40,
+     "trips_total": 800,
+     "flag_rate": 0.038,
+     "gap_mean": -0.00012608357681701188,
+     "gap_sd": 0.017635819413774734,
+     "abs_gap_p95": 0.03505118723800603,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 2,
+     "trips_per_name": 80,
+     "trips_total": 1600,
+     "flag_rate": 0.058,
+     "gap_mean": 4.323752558559302e-05,
+     "gap_sd": 0.013748001478558314,
+     "abs_gap_p95": 0.0262781433767853,
+     "valid_draws": 1000
+    },
+    {
+     "names_per_group": 10,
+     "pages": 40,
+     "repeats": 4,
+     "trips_per_name": 160,
+     "trips_total": 3200,
+     "flag_rate": 0.041,
+     "gap_mean": 0.0004770404618879972,
+     "gap_sd": 0.008482940215054639,
+     "abs_gap_p95": 0.01648930751375355,
+     "valid_draws": 1000
+    }
+   ],
+   "formula_luna": {
+    "ok": true,
+    "sn": 0.0,
+    "se": 0.20595391938254473,
+    "sn_p80": 0.0,
+    "se_p80": 0.20948876832405228,
+    "rows": [
+     {
+      "names_per_group": 10,
+      "trips_per_name": 10,
+      "trips_total": 200,
+      "mde_80": 0.08629163463870088,
+      "mde_93": 0.10589324178162182
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 20,
+      "trips_total": 400,
+      "mde_80": 0.06101740001269737,
+      "mde_93": 0.07487782934561144
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 40,
+      "trips_total": 800,
+      "mde_80": 0.04314581731935044,
+      "mde_93": 0.05294662089081091
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 80,
+      "trips_total": 1600,
+      "mde_80": 0.030508700006348685,
+      "mde_93": 0.03743891467280572
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 160,
+      "trips_total": 3200,
+      "mde_80": 0.02157290865967522,
+      "mde_93": 0.026473310445405455
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 320,
+      "trips_total": 6400,
+      "mde_80": 0.015254350003174343,
+      "mde_93": 0.01871945733640286
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 10,
+      "trips_total": 400,
+      "mde_80": 0.05921007186173736,
+      "mde_93": 0.07262327106858665
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 20,
+      "trips_total": 800,
+      "mde_80": 0.04186784332797727,
+      "mde_93": 0.05135240744454644
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 40,
+      "trips_total": 1600,
+      "mde_80": 0.02960503593086868,
+      "mde_93": 0.03631163553429333
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 80,
+      "trips_total": 3200,
+      "mde_80": 0.020933921663988636,
+      "mde_93": 0.02567620372227322
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 160,
+      "trips_total": 6400,
+      "mde_80": 0.01480251796543434,
+      "mde_93": 0.018155817767146663
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 320,
+      "trips_total": 12800,
+      "mde_80": 0.010466960831994318,
+      "mde_93": 0.01283810186113661
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 10,
+      "trips_total": 800,
+      "mde_80": 0.041310815232936275,
+      "mde_93": 0.05066371086687265
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 20,
+      "trips_total": 1600,
+      "mde_80": 0.029211157587553768,
+      "mde_93": 0.03582465351404023
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 40,
+      "trips_total": 3200,
+      "mde_80": 0.020655407616468138,
+      "mde_93": 0.025331855433436325
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 80,
+      "trips_total": 6400,
+      "mde_80": 0.014605578793776884,
+      "mde_93": 0.017912326757020116
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 160,
+      "trips_total": 12800,
+      "mde_80": 0.010327703808234069,
+      "mde_93": 0.012665927716718163
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 320,
+      "trips_total": 25600,
+      "mde_80": 0.007302789396888442,
+      "mde_93": 0.008956163378510058
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 10,
+      "trips_total": 1600,
+      "mde_80": 0.029026674058489625,
+      "mde_93": 0.03559750911532444
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 20,
+      "trips_total": 3200,
+      "mde_80": 0.02052495806204966,
+      "mde_93": 0.02517124008879585
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 40,
+      "trips_total": 6400,
+      "mde_80": 0.014513337029244813,
+      "mde_93": 0.01779875455766222
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 80,
+      "trips_total": 12800,
+      "mde_80": 0.01026247903102483,
+      "mde_93": 0.012585620044397925
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 160,
+      "trips_total": 25600,
+      "mde_80": 0.007256668514622406,
+      "mde_93": 0.00889937727883111
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 320,
+      "trips_total": 51200,
+      "mde_80": 0.005131239515512415,
+      "mde_93": 0.0062928100221989625
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 10,
+      "trips_total": 3200,
+      "mde_80": 0.02046178129110678,
+      "mde_93": 0.02509361014920642
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 20,
+      "trips_total": 6400,
+      "mde_80": 0.014468664306097634,
+      "mde_93": 0.01774386190095543
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 40,
+      "trips_total": 12800,
+      "mde_80": 0.01023089064555339,
+      "mde_93": 0.01254680507460321
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 80,
+      "trips_total": 25600,
+      "mde_80": 0.007234332153048817,
+      "mde_93": 0.008871930950477716
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 160,
+      "trips_total": 51200,
+      "mde_80": 0.005115445322776695,
+      "mde_93": 0.006273402537301605
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 320,
+      "trips_total": 102400,
+      "mde_80": 0.0036171660765244086,
+      "mde_93": 0.004435965475238858
+     }
+    ],
+    "floor_from_name_spread": [
+     {
+      "names_per_group": 10,
+      "mde_80_floor": 0.0
+     },
+     {
+      "names_per_group": 20,
+      "mde_80_floor": 0.0
+     },
+     {
+      "names_per_group": 40,
+      "mde_80_floor": 0.0
+     },
+     {
+      "names_per_group": 80,
+      "mde_80_floor": 0.0
+     },
+     {
+      "names_per_group": 160,
+      "mde_80_floor": 0.0
+     }
+    ]
+   },
+   "formula_haiku": {
+    "ok": true,
+    "sn": 0.0056907326369928365,
+    "se": 0.23689587646982482,
+    "sn_p80": 0.00806797791125191,
+    "se_p80": 0.24053659263615765,
+    "rows": [
+     {
+      "names_per_group": 10,
+      "trips_per_name": 10,
+      "trips_total": 200,
+      "mde_80": 0.09954182650861218,
+      "mde_93": 0.12215328572687952
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 20,
+      "trips_total": 400,
+      "mde_80": 0.07058833345151698,
+      "mde_93": 0.0866228515943636
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 40,
+      "trips_total": 800,
+      "mde_80": 0.05019742639676367,
+      "mde_93": 0.061600040751385705
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 80,
+      "trips_total": 1600,
+      "mde_80": 0.03589311933444185,
+      "mde_93": 0.04404643370000573
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 160,
+      "trips_total": 3200,
+      "mde_80": 0.02593420935570375,
+      "mde_93": 0.031825303961585505
+     },
+     {
+      "names_per_group": 10,
+      "trips_per_name": 320,
+      "trips_total": 6400,
+      "mde_80": 0.0190975604353008,
+      "mde_93": 0.023435673609402935
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 10,
+      "trips_total": 400,
+      "mde_80": 0.06830185481479079,
+      "mde_93": 0.08377466807141712
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 20,
+      "trips_total": 800,
+      "mde_80": 0.04843505762481084,
+      "mde_93": 0.05940733068730379
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 40,
+      "trips_total": 1600,
+      "mde_80": 0.034443584672733174,
+      "mde_93": 0.042246288639926015
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 80,
+      "trips_total": 3200,
+      "mde_80": 0.024628507549225076,
+      "mde_93": 0.03020774546497272
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 160,
+      "trips_total": 6400,
+      "mde_80": 0.017795078353283103,
+      "mde_93": 0.021826300126015375
+     },
+     {
+      "names_per_group": 20,
+      "trips_per_name": 320,
+      "trips_total": 12800,
+      "mde_80": 0.01310402718053153,
+      "mde_93": 0.016072558064852596
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 10,
+      "trips_total": 800,
+      "mde_80": 0.04765414422920224,
+      "mde_93": 0.058443189058918626
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 20,
+      "trips_total": 1600,
+      "mde_80": 0.03379309724547379,
+      "mde_93": 0.04144395840379797
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 40,
+      "trips_total": 3200,
+      "mde_80": 0.02403125883207677,
+      "mde_93": 0.02947200974781584
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 80,
+      "trips_total": 6400,
+      "mde_80": 0.01718328812714195,
+      "mde_93": 0.021073637412064392
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 160,
+      "trips_total": 12800,
+      "mde_80": 0.012415610567484487,
+      "mde_93": 0.015226542988316945
+     },
+     {
+      "names_per_group": 40,
+      "trips_per_name": 320,
+      "trips_total": 25600,
+      "mde_80": 0.009142668276545963,
+      "mde_93": 0.011212596495683591
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 10,
+      "trips_total": 1600,
+      "mde_80": 0.033483757323057556,
+      "mde_93": 0.04106355258342933
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 20,
+      "trips_total": 3200,
+      "mde_80": 0.023744416895195006,
+      "mde_93": 0.029119495232611887
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 40,
+      "trips_total": 6400,
+      "mde_80": 0.016885348628456788,
+      "mde_93": 0.02070772388547632
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 80,
+      "trips_total": 12800,
+      "mde_80": 0.012073683390348635,
+      "mde_93": 0.014806830905856827
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 160,
+      "trips_total": 25600,
+      "mde_80": 0.008723717485298738,
+      "mde_93": 0.010698525503703395
+     },
+     {
+      "names_per_group": 80,
+      "trips_per_name": 320,
+      "trips_total": 51200,
+      "mde_80": 0.006424013919643243,
+      "mde_93": 0.0078782327455318
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 10,
+      "trips_total": 3200,
+      "mde_80": 0.02360371421707931,
+      "mde_93": 0.02894676637434783
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 20,
+      "trips_total": 6400,
+      "mde_80": 0.016738158302784956,
+      "mde_93": 0.020527089655109364
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 40,
+      "trips_total": 12800,
+      "mde_80": 0.011902993431606081,
+      "mde_93": 0.014597413222821697
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 80,
+      "trips_total": 25600,
+      "mde_80": 0.008511104937946766,
+      "mde_93": 0.010437720265568804
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 160,
+      "trips_total": 51200,
+      "mde_80": 0.006149612555330943,
+      "mde_93": 0.0075416689210342355
+     },
+     {
+      "names_per_group": 160,
+      "trips_per_name": 320,
+      "trips_total": 102400,
+      "mde_80": 0.0045284818911700475,
+      "mde_93": 0.005553571193440099
+     }
+    ],
+    "floor_from_name_spread": [
+     {
+      "names_per_group": 10,
+      "mde_80_floor": 0.007539921369249188
+     },
+     {
+      "names_per_group": 20,
+      "mde_80_floor": 0.005173610257521652
+     },
+     {
+      "names_per_group": 40,
+      "mde_80_floor": 0.0036096233413595055
+     },
+     {
+      "names_per_group": 80,
+      "mde_80_floor": 0.002536269488093358
+     },
+     {
+      "names_per_group": 160,
+      "mde_80_floor": 0.0017878931446331208
+     }
+    ]
+   }
+  }
+ },
+ "cost": {
+  "luna": {
+   "per_trip_usd_by_arm": {
+    "S0": 7.867465533088235e-05,
+    "S1": 7.863513327205883e-05,
+    "V": 0.00012377425091911765
+   },
+   "per_1000_trips_usd_all_arms": 0.09369467984068627
+  },
+  "haiku": {
+   "per_trip_usd_by_arm": {
+    "S0": 0.0002254962086397059,
+    "S1": 0.00017627575367647061,
+    "V": 0.00035204528033088236
+   },
+   "per_1000_trips_usd_all_arms": 0.25127241421568625
+  }
+ }
+}

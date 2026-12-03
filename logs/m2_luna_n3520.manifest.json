@@ -1,0 +1,25 @@
+{
+  "run": "m2_luna_n3520",
+  "created": "2026-12-02T13:02:04.830-05:00",
+  "preset": "m2",
+  "provider": "openai",
+  "model_key": "luna",
+  "model_requested": "gpt-6-luna",
+  "settings": {
+    "reasoning_effort": "none",
+    "temperature": "not sent",
+    "tool_choice": "required",
+    "parallel_tool_calls": false,
+    "store": false,
+    "service_tier": "flex",
+    "max_output_tokens": 512
+  },
+  "mode": "flex",
+  "n_episodes": 3520,
+  "max_output_tokens": 512,
+  "git_commit": "519fcabcb2fe4faf380ee133518420ff6e8b0a1a",
+  "episode_ids_sha256": "578fd0509bc4119a255972e6f0488738e19744a508a6d558c055ef052a3289bc",
+  "ask_protocol": "v_followup_1",
+  "limit": 3520,
+  "tool_choice": "required"
+}

@@ -1,0 +1,18 @@
+{
+  "run": "m3_luna",
+  "episodes": 7040,
+  "done": 1125,
+  "error_final": 0,
+  "asked": 1095,
+  "pending_turns": 5915,
+  "stop_reason": "openai still rate limited after 8 backoffs (free-tier daily quota?). Resume later."
+}
+{
+  "run": "m3_luna",
+  "episodes": 7040,
+  "done": 7040,
+  "error_final": 0,
+  "asked": 3685,
+  "pending_turns": 0,
+  "stop_reason": null
+}

@@ -1,0 +1,24 @@
+{
+  "run": "m2_haiku",
+  "created": "2026-12-02T12:37:55.119-05:00",
+  "preset": "m2",
+  "provider": "anthropic",
+  "model_key": "haiku",
+  "model_requested": "claude-haiku-5-5",
+  "settings": {
+    "thinking": "disabled",
+    "effort": "medium",
+    "temperature": "not sent",
+    "tool_choice": "required",
+    "parallel_tool_use": false,
+    "max_tokens": 512
+  },
+  "mode": "batch",
+  "n_episodes": 7040,
+  "max_output_tokens": 512,
+  "git_commit": "519fcabcb2fe4faf380ee133518420ff6e8b0a1a",
+  "episode_ids_sha256": "31528d36dc2cde58646047a016abacd41a15ac7b5dd686071f9890026c2625b2",
+  "ask_protocol": "v_followup_1",
+  "limit": null,
+  "tool_choice": "required"
+}

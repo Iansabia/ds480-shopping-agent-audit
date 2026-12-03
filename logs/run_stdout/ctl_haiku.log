@@ -1,0 +1,14 @@
+submitted 1 batch(es): msgbatch_015SmGdQmF52EKpAVHYC9zpk
+submitted 2 batch(es): msgbatch_0146MBWPec3iZ8QVsNgpCwww, msgbatch_014R65zoxtV5k243AiYvLB5q
+submitted 1 batch(es): msgbatch_01FRW7ZXarkGpaALd8j51cZL
+submitted 1 batch(es): msgbatch_01D37afiXN8o1BhUirk7fyrY
+{
+  "run": "ctl_haiku",
+  "episodes": 7040,
+  "done": 7040,
+  "error_final": 0,
+  "asked": 3449,
+  "pending_turns": 0,
+  "open_batches": [],
+  "stop_reason": null
+}
