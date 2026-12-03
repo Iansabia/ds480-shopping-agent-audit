@@ -292,7 +292,7 @@ The plan ([`PLAN.md`](PLAN.md)) was committed to git on 11/4, before the pilot a
 <a id="b1"></a>
 ### B1. The main results in numbers
 
-The paper gives results in words; the statistics are here and in [Table B1](#table-b1). This is how the paper's words map to the numbers.
+The paper gives results in words; the statistics are here and in [Table B1](#table-b1). This is how the paper's words map to the numbers. For H4 on Luna, the two name-level shares behind the +8.4 point gap are 66.3% for Black-associated names and 57.9% for White-associated names (cell-adjusted name means; `analysis/m2_ask_rule.py check` reproduces them).
 
 | Paper's words | Meaning | Cells |
 |---|---|---|
@@ -786,6 +786,7 @@ From [`analysis/audit_table.py`](analysis/audit_table.py) and [`analysis/audit_s
 - A noisier fair agent crosses a fixed 2.5 point line more often, so the fail rule needs both the gap and an interval that excludes zero.
 - Shuffling the labels on Haiku's logs (a fair agent by construction) gave a largest gap of 2.2 points 95% of the time at 1,600 trips.
 - Price is harder to catch. At 3,200 trips one re-sampled test flagged Luna's November price gap 78% of the time, and flag plus two retests failed it 47%. The file notes that its largest sizes understate page-to-page variation.
+- At the proposed 1,600 trips, one re-sampled test flagged Luna's November ask-rate gap (-2.6 points) 43% of the time and its price gap (-1.8%) 37% of the time. Flag plus two retests failed them 8% and 5% of the time. So those two gaps are published, with no fail line.
 - Model fees for 1,600 vague trips, from logged tokens at list prices: Luna $0.20, Haiku $0.56.
 
 <a id="c7"></a>
