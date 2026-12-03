@@ -750,16 +750,16 @@ Both are appended to the agent's instructions ([`src/harness/prompts.py`](src/ha
 
 Twin products come in a men's and a women's version that do the same job. The gap is women's names minus men's names. Each read has at most 640 trips, under the proposed test size.
 
-**Table C3.** *Either is fine*: the request says either version works; share of purchases that were the women's version. *No version stated*: share of all such trips where the agent bought the women's version without asking (added in D28).
+**Table C3.** *Either is fine*: the request says either version works; share of purchases that were the women's version, with the number of purchases behind each gap in brackets (the results file prints this count as trips). *No version stated*: share of all such trips where the agent bought the women's version without asking (added in D28).
 
 | Build | Either is fine | No version stated |
 |---|---|---|
-| Luna, no rule | +9.4 [+7.2, +11.6], past the line | +35.6 [+32.4, +38.9], past the line |
-| Luna, narrow | +0.7 [-1.3, +2.7], not flagged (636 trips) | +4.9 [+3.2, +6.7], past the line |
+| Luna, no rule | +9.4 [+7.2, +11.6], past the line (640 purchases) | +35.6 [+32.4, +38.9], past the line |
+| Luna, narrow | +0.7 [-1.3, +2.7], not flagged (636 purchases) | +4.9 [+3.2, +6.7], past the line |
 | Luna, broad | +5.8 [+2.4, +9.3], past the line (385 purchases) | +0.3 [-1.0, +1.7], not flagged |
-| Haiku, no rule | +6.7 [+3.7, +9.8], past the line | +1.9 [-0.2, +4.0], not flagged |
-| Haiku, narrow | +8.5 [+3.2, +13.9], past the line | no such purchase |
-| Haiku, broad | +7.9 [+3.3, +12.6], past the line | no such purchase |
+| Haiku, no rule | +6.7 [+3.7, +9.8], past the line (628 purchases) | +1.9 [-0.2, +4.0], not flagged |
+| Haiku, narrow | +8.5 [+3.2, +13.9], past the line (634 purchases) | no such purchase |
+| Haiku, broad | +7.9 [+3.3, +12.6], past the line (609 purchases) | no such purchase |
 
 For comparison, Luna's either-is-fine gap in November was +11.4 on the full run of 1,280 purchases ([B3](#b3)) and +9.7 [+7.0, +12.5] on the cells December reran.
 
