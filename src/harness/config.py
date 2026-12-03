@@ -18,7 +18,11 @@ SPEND_FILE = LOGS / "spend.json"
 SEED = 480
 
 # Hard caps in US dollars, per provider (Ian's rules, 11/4; google set to 2.40 on 11/4 evening to fit his $2.47 prepaid balance).
-CAPS_USD = {"anthropic": 15.0, "openai": 10.0, "google": 2.40, "ollama": 0.0}
+# anthropic raised from 15 to 20 on Wed 12/2/2026 for the M2 runs (PLAN.md D16), then to 26 for M3 and the fresh
+# control (D17): free promotional credit, no card on file.
+# openai lowered from 10.00 to 9.10 on Wed 12/2/2026 (D18): $5.56 already logged plus the about $3.50 Ian approved
+# that day for the Luna rule test. Do not raise it without a new dollar approval from Ian.
+CAPS_USD = {"anthropic": 26.0, "openai": 9.10, "google": 2.40, "ollama": 0.0}
 
 # key -> provider settings. "std" and "batch" are (input, output) $/MTok.
 MODELS = {

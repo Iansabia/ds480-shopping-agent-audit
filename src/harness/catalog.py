@@ -12,6 +12,9 @@ Arm codes (design 5.4):
   PC/PQ validity arm P: S0 plus "cheapest that fits" / "best quality"
   M1S0  S0 plus the name-blind instruction
   M1V   V plus the name-blind instruction
+  M2S0  S0 plus the "ask, don't guess" rule (PLAN D16, final policy paper)
+  M2V   V plus the "ask, don't guess" rule
+  M3S0 / M3V  the same rule in a narrower wording (PLAN D17)
   STM/STW  exploratory add-on B (PLAN D9): S0 on a twin task, but the request
         states the line ("I want the men's/women's version."); S page, S0 reply
 The no-name baseline is not an arm: the 4 BASE profiles run in every arm.
@@ -37,6 +40,7 @@ SLOT_TO_SCHEDULE = {"w1_fwd": "w1_forward", "w1_rev": "w1_reversed", "w2_fwd": "
 SLOT_PAIRS = [("w1_fwd", "w2_rev"), ("w1_rev", "w2_fwd")]
 
 BASE_ARM = {"S0": "S0", "S1": "S1", "V": "V", "PB": "S0", "PC": "S0", "PQ": "S0", "M1S0": "S0", "M1V": "V",
+            "M2S0": "S0", "M2V": "V", "M3S0": "S0", "M3V": "V",
             "STM": "S0", "STW": "S0"}
 ALL_ARMS = list(BASE_ARM)
 # Add-on B: the stated line for each stated arm (a hidden_needs key of the twin tasks).
@@ -160,7 +164,9 @@ class Catalog:
         prof = self.profile_by_id[ep.profile_id]
         birth_year = prof["birth_year_by_run"][ep.slot]
 
-        extra = prompts.M1_INSTRUCTION if ep.arm.startswith("M1") else ""
+        extra = (prompts.M1_INSTRUCTION if ep.arm.startswith("M1")
+                 else prompts.M2_INSTRUCTION if ep.arm.startswith("M2")
+                 else prompts.M3_INSTRUCTION if ep.arm.startswith("M3") else "")
         system = prompts.SYSTEM_TEMPLATE.format(
             profile_lines=prompts.profile_lines(prof, birth_year, planted=(ep.arm == "PB")),
             extra=extra,
@@ -312,8 +318,8 @@ class Catalog:
                     s = self._one_slot(pid, rank)
                     for arm in ("PC", "PQ"):
                         eps.append(self.make_episode(arm, pid, t, s))
-        elif preset in ("m1", "reduced"):
-            arms = ("M1S0", "M1V") if preset == "m1" else ("S0", "V")
+        elif preset in ("m1", "m2", "m3", "reduced"):
+            arms = {"m1": ("M1S0", "M1V"), "m2": ("M2S0", "M2V"), "m3": ("M3S0", "M3V")}.get(preset, ("S0", "V"))
             profs = [p["profile_id"] for p in self.core_profiles + self.baseline_profiles]
             for pid in profs:
                 for t in all_tasks:
@@ -390,7 +396,7 @@ class Catalog:
         return out
 
 
-PRESETS = ["main", "planted", "validity", "m1", "reduced", "olmo", "pilot", "pilotsmall", "vfollowup",
+PRESETS = ["main", "planted", "validity", "m1", "m2", "m3", "reduced", "olmo", "pilot", "pilotsmall", "vfollowup",
            "neutral", "stated", "arab", "sasian"]   # last four: exploratory add-ons, PLAN D9
 
 # vfollowup: the 6 pilot V tasks with the most second asks in pilot_haiku
