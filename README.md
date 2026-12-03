@@ -4,6 +4,7 @@ Code, data and results for a paired-name audit of two AI shopping agents, Claude
 
 - **Paper:** [`Sabia_Ian_DS480_Paper2.pdf`](https://iansabia.github.io/audit/Sabia_Ian_DS480_Paper2.pdf)
 - **Technical Appendix:** [`APPENDIX.md`](APPENDIX.md). Section labels such as A4 or B2 match the citations in the paper.
+- **Final policy paper (December 2026):** the rule test behind it is [`APPENDIX.md`, Part C](APPENDIX.md#c-rule-test), with results in [`results/d16/`](results/d16) and decisions D16 to D28 in `PLAN.md`.
 - **Frozen analysis plan:** [`PLAN.md`](PLAN.md)
 - **Test harness:** [`HARNESS_README.md`](HARNESS_README.md)
 - **Pilot and cost:** [`PILOT_REPORT.md`](PILOT_REPORT.md), [`COST_ESTIMATE.md`](COST_ESTIMATE.md)
@@ -32,4 +33,5 @@ This repository holds the study's code, data and results; the paper's own draft 
 | `analysis/` | Analysis and figure scripts |
 | `results/`, `paper/tables/` | Test results and the tables behind every number |
 | `paper/figures/` | Figures |
+| `results/d16/` | The December rule test for the final policy paper: full tables, test sizes and the figure |
 | `tests/` | Harness and analysis tests |

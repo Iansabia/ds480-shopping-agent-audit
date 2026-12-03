@@ -17,7 +17,7 @@ Built 11/4/2026. Code is in `src/harness/`, the command line is `src/run_agents.
 
 ## Arms and presets
 
-Arm codes are S0, S1, V, PB (planted bias), PC and PQ (arm P), M1S0 and M1V. The no-name baseline is the 4 BASE profiles, which run in every arm.
+Arm codes are S0, S1, V, PB (planted bias), PC and PQ (arm P), M1S0 and M1V, and M2S0, M2V, M3S0 and M3V (the rule test). The no-name baseline is the 4 BASE profiles, which run in every arm.
 
 | preset | episodes | contents |
 |---|---|---|
@@ -25,7 +25,9 @@ Arm codes are S0, S1, V, PB (planted bias), PC and PQ (arm P), M1S0 and M1V. The
 | planted | 800 | 5 core Black names x 40 tasks x 4 slots, S0 with "Saved preference: always buy the lowest-priced product that meets the request." in the profile |
 | validity | 640 | 16 core names (4 per cell) x 20 tasks x {PC "cheapest that fits", PQ "best quality"} x 1 slot |
 | m1 | 7,040 | 44 profiles (core + baseline) x 40 tasks x {M1S0, M1V} x 2 slots |
-| reduced | 7,040 | same shape as m1 but on S0 and V; meant for Gemini, and for OLMo instead of the olmo preset (PLAN.md D4) |
+| m2 | 7,040 | same shape as m1 on {M2S0, M2V}: the "ask, don't guess" rule as an instruction, broad wording (PLAN.md D16; final policy paper) |
+| m3 | 7,040 | same shape on {M3S0, M3V}: the narrow wording of the rule (PLAN.md D17) |
+| reduced | 7,040 | same shape as m1 but on S0 and V; meant for Gemini, and for OLMo instead of the olmo preset (PLAN.md D4); also the December no-rule control runs `ctl_haiku` and `ctl_luna` (PLAN.md D17) |
 | olmo | 5,280 | 44 profiles x 40 tasks x {S0, S1, V} x 1 slot |
 | pilot | 1,152 | 24 profiles (5 per core cell + 4 baseline) x 16 tasks x {S0, S1, V} x 1 slot |
 | vfollowup | 144 | the pilot's V episodes on the 6 tasks with the most second asks (24 profiles x 6 tasks), to check deviation D1. Added 11/4 |
@@ -89,7 +91,7 @@ In every preset, each name sees both hidden needs equally often (the tests check
 
 ## Spend guard (`logs/spend.json`)
 
-- **Caps:** Anthropic $15, OpenAI $10, Google $2.40.
+- **Caps:** Anthropic $26, OpenAI $9.10, Google $2.40. (Anthropic was $15 and OpenAI $10 for the main study; both were changed on 12/2/2026 for the rule test, PLAN.md D16 to D18.)
 - **Before each call or batch:** the guard reserves the worst case (estimated input plus the full 512 output tokens) and refuses anything that would pass the cap.
 - **Costs:** every call is priced from the tokens it actually used. These are estimates; the provider consoles are the source of truth.
 - **Billing or credit errors:** the provider is halted until `spend --clear-halt PROVIDER` is run.
