@@ -376,6 +376,7 @@ Each row is a tested gap from the exploratory family: Black- minus White-associa
 | Wrong product, hidden need fine hair or a light shade | +6.9 (+2.1 to +11.6), q = .057 | +1.4 (-3.1 to +5.9), q = .81 |
 
 - Luna's two wrong-product gaps run in opposite directions, which is what the paper means by "the names shifted who got the wrong product".
+- Luna's shares behind those two gaps, among purchases made without asking: with a hidden need of coily hair or a deep shade, the wrong product went to 32.4% of Black-associated names and 42.3% of White-associated names; with a hidden need of fine hair or a light shade, to 64.8% and 57.9% (`mean_a` and `mean_b` in [`results/exploratory.csv`](results/exploratory.csv); also listed in [`results/d16/paper3_facts.md`](results/d16/paper3_facts.md)).
 - The caption's levels are raw shares. Luna asked on 47% of vague requests (all 68 accounts; [B4](#b4)).
 - On hair and skin tasks, its purchases made without asking were the other need's product in 273 of 554 (49.3%) for Black-associated names and 244 of 496 (49.2%) for White-associated names.
 - Counted per hair or skin request (1,600 per group), Black-associated names got more wrong products, 273 vs 244, because Luna asked them less often on these tasks (65.4% vs 69.0%, raw shares) and so bought without asking more often.
@@ -800,6 +801,7 @@ A random 200 first questions on clear requests from Haiku (100 with no rule, 100
 - One store, 40 names, two low-cost models with thinking off, one run per condition, one day.
 - Intervals are unadjusted, and the D28 read sits outside the Benjamini-Hochberg family printed in the results file.
 - The scripted buyer always answers truthfully. Real buyers may not answer, or may quit when asked.
+- The store had no approval step. A `buy` call ended the trip ([A1](#a1); [`HARNESS_README.md`](HARNESS_README.md), Flow), so no buyer reviewed a purchase before it was made.
 - The control repeats November's names and pages, so it is not an independent retest.
 - The test read two of the four comparisons the paper's policy names: guessed picks by race-associated names and version picks by gender-associated names.
 - Not run: a buyer who never answers, a default for twin products, and any test at the proposed size on fresh names and pages.
